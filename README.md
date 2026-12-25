@@ -126,3 +126,7 @@ dotnet test PhoenixLmdb.Sql.slnx
 
 Build settings are in `Directory.Build.props`: nullable reference types, warnings as errors, and the latest
 recommended analyzers. Package versions are managed centrally in `Directory.Packages.props`.
+
+## License
+
+Licensed under the [Apache License, Version 2.0](LICENSE). Copyright © Endpoint Systems.
