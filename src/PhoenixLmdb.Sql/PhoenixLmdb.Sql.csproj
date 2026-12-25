@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>PhoenixLmdb.Sql</RootNamespace>
+    <Description>SQL lexer, syntax tree and recursive-descent parser for a SQL subset, for PhoenixLmdb.</Description>
+    <IsAotCompatible>true</IsAotCompatible>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="PhoenixLmdb.Sql.Tests" />
+  </ItemGroup>
+
+</Project>

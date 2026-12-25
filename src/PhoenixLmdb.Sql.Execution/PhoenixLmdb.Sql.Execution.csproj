@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>PhoenixLmdb.Sql.Execution</RootNamespace>
+    <Description>Executes SQL statements against a PhoenixLmdb engine: one database per table, schemas in a catalog.</Description>
+    <IsAotCompatible>true</IsAotCompatible>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../PhoenixLmdb.Sql/PhoenixLmdb.Sql.csproj" />
+    <!-- The engine lives in the sibling phoenixlmdb repository. -->
+    <ProjectReference Include="../../../phoenixlmdb/src/PhoenixLmdb/PhoenixLmdb.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="PhoenixLmdb.Sql.Execution.Tests" />
+  </ItemGroup>
+
+</Project>

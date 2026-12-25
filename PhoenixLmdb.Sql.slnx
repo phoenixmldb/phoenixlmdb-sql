@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PhoenixLmdb.Sql/PhoenixLmdb.Sql.csproj" />
+    <Project Path="src/PhoenixLmdb.Sql.Execution/PhoenixLmdb.Sql.Execution.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PhoenixLmdb.Sql.Tests/PhoenixLmdb.Sql.Tests.csproj" />
+    <Project Path="tests/PhoenixLmdb.Sql.Execution.Tests/PhoenixLmdb.Sql.Execution.Tests.csproj" />
+  </Folder>
+</Solution>
